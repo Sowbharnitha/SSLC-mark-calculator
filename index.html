@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SSLC Mark Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🎓 SSLC Mark Calculator</h2>
+
+        <div class="form-group">
+            <input type="text" id="name" placeholder="Student Name">
+        </div>
+
+        <div class="form-group">
+            <input type="number" id="tamil" placeholder="Tamil">
+            <input type="number" id="english" placeholder="English">
+            <input type="number" id="maths" placeholder="Maths">
+            <input type="number" id="science" placeholder="Science">
+            <input type="number" id="social" placeholder="Social">
+        </div>
+
+        <button onclick="calculate()">Calculate Result</button>
+
+        <div id="result" class="result-card"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
